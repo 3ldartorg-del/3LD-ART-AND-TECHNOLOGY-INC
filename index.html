@@ -1,1 +1,1293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3LD ART AND TECHNOLOGY INC | 3ldart.store — Contemporary Digital Art &amp; Creative Technology Nonprofit in New York, NY</title>
+  <meta name="description" content="Official website of 3LD ART AND TECHNOLOGY INC (Federal EIN: 93-4576423), a New York City 501(c)(3) nonprofit bridging contemporary visual art, spatial media, and accessible creative technology education." />
 
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Space Grotesk & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+            display: ['Space Grotesk', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            obsidian: {
+              950: '#080A0D',
+              900: '#0E1116',
+              800: '#171C24',
+              700: '#242C38',
+            },
+            teal: {
+              600: '#0D9488',
+              500: '#14B8A6',
+              400: '#2DD4BF',
+              100: '#CCFBF1',
+              50: '#F0FDFA',
+            },
+            copper: {
+              600: '#C4732B',
+              500: '#E08E45',
+              400: '#ECA76A',
+              100: '#FCEBD9',
+              50: '#FEF6EE',
+            },
+            museum: {
+              300: '#D6D3CB',
+              200: '#E7E5DE',
+              100: '#F2F0EA',
+              50: '#FAF9F6',
+            },
+            slateink: {
+              900: '#1E293B',
+              700: '#334155',
+              600: '#475569',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Smooth view transitions */
+    .page-view {
+      display: none;
+      animation: galleryReveal 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .page-view.active {
+      display: block;
+    }
+    @keyframes galleryReveal {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    /* Architectural NYC Gallery Grid Backdrop */
+    .gallery-grid-bg {
+      background-image:
+        radial-gradient(circle at 85% 18%, rgba(20, 184, 166, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 12% 82%, rgba(224, 142, 69, 0.11) 0%, transparent 45%),
+        linear-gradient(to right, rgba(14, 17, 22, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(14, 17, 22, 0.045) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+    }
+  </style>
+</head>
+<body class="bg-museum-50 text-slateink-900 font-sans antialiased flex flex-col min-h-screen selection:bg-teal-100 selection:text-obsidian-900">
+
+  <!-- Top Official Nonprofit Verification Ribbon -->
+  <div class="bg-obsidian-950 text-museum-100 text-xs py-2.5 px-4 border-b border-obsidian-800">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1.5 text-center sm:text-left">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-3 gap-y-1">
+        <span class="inline-flex items-center gap-2 font-bold tracking-wider text-white uppercase">
+          <span class="w-2 h-2 rounded-full bg-teal-400 animate-pulse"></span>
+          3LD ART AND TECHNOLOGY INC
+        </span>
+        <span class="hidden md:inline text-obsidian-700">&bull;</span>
+        <span class="text-slate-300">501(c)(3) Arts &amp; Creative Tech Nonprofit &bull; Federal EIN: <strong class="text-teal-400 font-mono">93-4576423</strong></span>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+        <a href="mailto:query@3ldart.store" class="text-copper-400 hover:text-white underline decoration-teal-500 underline-offset-2 transition">
+          query@3ldart.store
+        </a>
+        <span class="hidden lg:inline text-slate-400">33 W END AVE APT 3F, NEW YORK NY 10023</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Contemporary Gallery Header -->
+  <header class="sticky top-0 z-40 bg-museum-50/95 backdrop-blur-md border-b border-museum-200 shadow-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Custom Geometric Spatial-Cube Emblem & Organization Name -->
+        <a href="#home" data-route="home" class="nav-link flex items-center gap-3.5 group focus:outline-none">
+          <div class="w-11 h-11 rounded-2xl bg-obsidian-900 border border-teal-500/40 group-hover:border-copper-500 transition-colors flex items-center justify-center text-teal-400 shadow-sm shrink-0">
+            <!-- Bespoke 3D Spatial Wireframe Cube & Light Node SVG -->
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="12 2 21 7 21 17 12 22 3 17 3 7 12 2" />
+              <polyline points="3 7 12 12 21 7" />
+              <line x1="12" y1="22" x2="12" y2="12" />
+              <circle cx="12" cy="12" r="2" fill="#E08E45" stroke="none" />
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-bold text-base sm:text-lg lg:text-xl tracking-tight text-obsidian-900 leading-none">
+              3LD ART AND TECHNOLOGY INC
+            </span>
+            <span class="font-semibold text-[10px] tracking-[0.2em] text-teal-600 uppercase mt-1">
+              New York, NY &bull; 3ldart.store
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-1 lg:gap-1.5" aria-label="Primary Navigation">
+          <a href="#home" data-route="home" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">
+            Home
+          </a>
+          <a href="#about" data-route="about" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">
+            About Us
+          </a>
+          <a href="#contact" data-route="contact" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">
+            Contact Us
+          </a>
+          <a href="#privacy" data-route="privacy" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">
+            Privacy Policy
+          </a>
+          <a href="#terms" data-route="terms" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">
+            Terms of Use
+          </a>
+        </nav>
+
+        <!-- Desktop CTA -->
+        <div class="hidden lg:flex items-center">
+          <a href="#contact" data-route="contact" class="nav-link inline-flex items-center gap-2 bg-obsidian-900 hover:bg-obsidian-800 text-white border border-teal-500/40 text-xs uppercase tracking-wider font-bold px-4 py-2.5 rounded-xl shadow-sm transition-all">
+            <span>Partner &amp; Inquire</span>
+            <svg class="w-3.5 h-3.5 text-teal-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-obsidian-900 hover:bg-museum-200/70 focus:outline-none focus:ring-2 focus:ring-obsidian-900">
+          <span class="sr-only">Toggle navigation menu</span>
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-museum-50 border-t border-museum-200 px-4 pt-3 pb-5 space-y-1.5 shadow-lg">
+      <a href="#home" data-route="home" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">
+        Home
+      </a>
+      <a href="#about" data-route="about" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">
+        About Us
+      </a>
+      <a href="#contact" data-route="contact" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">
+        Contact Us
+      </a>
+      <a href="#privacy" data-route="privacy" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">
+        Privacy Policy
+      </a>
+      <a href="#terms" data-route="terms" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">
+        Terms of Use
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Multi-Page Container -->
+  <main class="flex-grow">
+
+    <!-- =========================================================
+         PAGE 1: HOME
+         ========================================================= -->
+    <section id="page-home" class="page-view active" aria-labelledby="home-heading">
+
+      <!-- Contemporary NYC Art & Creative Tech Hero -->
+      <div class="relative bg-museum-50 gallery-grid-bg border-b border-museum-200 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
+          <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+            <!-- Left 7 Columns: Editorial Mission & CTAs -->
+            <div class="lg:col-span-7 space-y-6">
+              <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white border border-museum-200 shadow-xs text-xs font-semibold text-obsidian-900">
+                <span class="w-2 h-2 rounded-full bg-teal-500"></span>
+                <span>New York, NY &bull; 501(c)(3) Nonprofit &bull; EIN: 93-4576423</span>
+              </div>
+
+              <h1 id="home-heading" class="font-display font-bold text-4xl sm:text-5xl lg:text-[3.75rem] tracking-tight leading-[1.08] text-obsidian-900">
+                Where <span class="text-teal-600">Contemporary Art</span> Meets Open <span class="text-copper-600">Creative Technology</span>.
+              </h1>
+
+              <p class="text-base sm:text-lg text-slateink-700 leading-relaxed max-w-2xl">
+                <strong>3LD ART AND TECHNOLOGY INC</strong> is a New York City 501(c)(3) cultural and educational nonprofit dedicated to democratizing spatial media, interactive light art, and creative coding tools for emerging artists, youth, and public audiences across Manhattan and the five boroughs.
+              </p>
+
+              <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+                <a href="#contact" data-route="contact" class="nav-link inline-flex items-center justify-center gap-2 bg-obsidian-900 hover:bg-obsidian-800 text-white border border-teal-500/40 font-semibold px-6 py-3.5 rounded-xl shadow-md transition-all">
+                  <span>Join Labs &amp; Residencies</span>
+                  <svg class="w-4 h-4 text-teal-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                  </svg>
+                </a>
+                <a href="#about" data-route="about" class="nav-link inline-flex items-center justify-center gap-2 bg-white hover:bg-museum-100 text-obsidian-900 border border-museum-300 font-semibold px-6 py-3.5 rounded-xl shadow-xs transition-all">
+                  <span>Explore Our NYC Charter</span>
+                </a>
+              </div>
+
+              <!-- 4-Card Impact Metrics Strip -->
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-6 border-t border-museum-200">
+                <div class="bg-white/95 rounded-2xl p-3.5 border border-museum-200">
+                  <p class="font-display font-bold text-xl sm:text-2xl text-obsidian-900 leading-none">501(c)(3)</p>
+                  <p class="text-[11px] font-semibold text-slateink-600 mt-1.5">Registered NYC Nonprofit</p>
+                </div>
+                <div class="bg-white/95 rounded-2xl p-3.5 border border-museum-200">
+                  <p class="font-display font-bold text-xl sm:text-2xl text-teal-600 leading-none">Free Labs</p>
+                  <p class="text-[11px] font-semibold text-slateink-600 mt-1.5">NYC Community Workshops</p>
+                </div>
+                <div class="bg-white/95 rounded-2xl p-3.5 border border-museum-200">
+                  <p class="font-display font-bold text-xl sm:text-2xl text-copper-600 leading-none">Open Tech</p>
+                  <p class="text-[11px] font-semibold text-slateink-600 mt-1.5">Creative Coding &amp; Spatial Kits</p>
+                </div>
+                <div class="bg-white/95 rounded-2xl p-3.5 border border-museum-200">
+                  <p class="font-display font-bold text-xl sm:text-2xl text-obsidian-900 leading-none">5 Boroughs</p>
+                  <p class="text-[11px] font-semibold text-slateink-600 mt-1.5">Public Gallery Exhibitions</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right 5 Columns: Digital Light Installation Hero Visual Card -->
+            <div class="lg:col-span-5 space-y-5">
+              <div class="rounded-3xl overflow-hidden shadow-xl border-2 border-obsidian-900/10 bg-gradient-to-br from-obsidian-950 via-obsidian-900 to-teal-600 aspect-[4/3] relative group">
+                <img
+                  src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1200&q=80"
+                  alt="Immersive light and digital media installation showcased by 3LD ART AND TECHNOLOGY INC in New York City"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                  onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                />
+                <!-- Graceful Gradient + Spatial Geometry Fallback -->
+                <div class="hidden w-full h-full flex flex-col items-center justify-center text-white p-8 text-center">
+                  <svg class="w-16 h-16 text-teal-400 mb-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <polygon points="12 2 21 7 21 17 12 22 3 17 3 7 12 2" />
+                    <polyline points="3 7 12 12 21 7" />
+                    <line x1="12" y1="22" x2="12" y2="12" />
+                  </svg>
+                  <p class="font-display font-bold text-2xl text-white">3LD ART AND TECHNOLOGY INC</p>
+                  <p class="text-xs uppercase tracking-widest text-teal-400 mt-1">New York, NY &bull; 3ldart.store</p>
+                </div>
+
+                <!-- Floating Registry Badge -->
+                <div class="absolute bottom-3 left-3 right-3 bg-obsidian-950/90 backdrop-blur-md text-white px-4 py-3 rounded-2xl border border-teal-500/30 flex items-center justify-between">
+                  <div>
+                    <p class="text-[10px] uppercase tracking-widest text-teal-400 font-bold">Official Registry</p>
+                    <p class="text-xs font-semibold text-museum-100">3ldart.store &bull; EIN: 93-4576423</p>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-full bg-copper-500 text-obsidian-950 text-[11px] font-bold">501(c)(3)</span>
+                </div>
+              </div>
+
+              <!-- Secondary Studio Coordinates Card -->
+              <div class="bg-obsidian-900 text-white rounded-3xl p-6 shadow-md border border-obsidian-800 flex items-start gap-4">
+                <div class="w-11 h-11 rounded-2xl bg-teal-500/15 border border-teal-400/40 text-teal-400 flex items-center justify-center shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                </div>
+                <div class="space-y-1">
+                  <p class="text-[11px] font-bold uppercase tracking-widest text-copper-400">Manhattan Creative Hub</p>
+                  <h2 class="font-display font-bold text-xl text-white">Open Access to Spatial &amp; Interactive Tools</h2>
+                  <p class="text-xs text-slate-300 leading-relaxed">
+                    Coordinated from <strong>33 W END AVE APT 3F, NEW YORK NY 10023</strong>, our nonprofit removes financial barriers to projection mapping, real-time graphics, and interactive sound design.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Creative Labs & Public Programs Explorer -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+          <div class="max-w-2xl space-y-2">
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-teal-600 bg-teal-50 border border-teal-100 px-3.5 py-1 rounded-full">
+              Interactive Curatorial Catalog
+            </span>
+            <h2 class="font-display font-bold text-3xl sm:text-5xl text-obsidian-900 leading-tight">
+              Creative Labs &amp; Public Programs Explorer
+            </h2>
+            <p class="text-slateink-600 text-sm sm:text-base">
+              Filter our New York City charitable programs by discipline and expand any card to inspect equipment access, workshop schedules, and open enrollment details.
+            </p>
+          </div>
+
+          <!-- Filterable Category Pills -->
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter Creative Labs and Public Programs">
+            <button type="button" data-filter="all" class="program-filter-pill px-4 py-2 rounded-full text-xs font-bold border transition bg-obsidian-900 text-white border-obsidian-900">
+              All Initiatives (4)
+            </button>
+            <button type="button" data-filter="digital-labs" class="program-filter-pill px-4 py-2 rounded-full text-xs font-bold border transition bg-white text-obsidian-900 border-museum-300 hover:bg-museum-100">
+              Digital Art Labs
+            </button>
+            <button type="button" data-filter="youth-tech" class="program-filter-pill px-4 py-2 rounded-full text-xs font-bold border transition bg-white text-obsidian-900 border-museum-300 hover:bg-museum-100">
+              Youth &amp; Community Tech
+            </button>
+            <button type="button" data-filter="exhibitions" class="program-filter-pill px-4 py-2 rounded-full text-xs font-bold border transition bg-white text-obsidian-900 border-museum-300 hover:bg-museum-100">
+              Public Exhibitions
+            </button>
+          </div>
+        </div>
+
+        <!-- Program Cards Grid with Curated Photography -->
+        <div id="programs-grid" class="grid md:grid-cols-2 gap-8">
+
+          <!-- Program Card 1: Digital Art Labs -->
+          <article data-category="digital-labs" class="program-card bg-white rounded-3xl overflow-hidden border border-museum-200 shadow-xs hover:shadow-md transition-all flex flex-col justify-between group">
+            <div>
+              <div class="h-52 bg-gradient-to-br from-obsidian-950 via-obsidian-900 to-teal-600 relative overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80"
+                  alt="Interactive sensors, microcontrollers, and spatial projection hardware in a creative technology lab"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                />
+                <div class="hidden w-full h-full flex items-center justify-center text-teal-400">
+                  <svg class="w-12 h-12" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                    <rect x="4" y="4" width="16" height="16" rx="2" />
+                    <path d="M9 9h6v6H9z" />
+                  </svg>
+                </div>
+                <span class="absolute top-3.5 left-3.5 bg-obsidian-950/85 backdrop-blur-sm text-teal-400 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                  Digital Art Labs
+                </span>
+              </div>
+              <div class="p-6 sm:p-7 space-y-2.5">
+                <h3 class="font-display font-bold text-2xl text-obsidian-900">Spatial Media &amp; Projection Prototyping Lab</h3>
+                <p class="text-sm text-slateink-600 leading-relaxed">
+                  Hands-on access to multi-channel projectors, spatial audio arrays, depth sensors, and real-time shaders for independent NYC media artists building large-scale installations.
+                </p>
+              </div>
+            </div>
+
+            <div class="px-6 sm:px-7 pb-6 pt-3 border-t border-museum-200">
+              <button type="button" class="expand-program-btn w-full flex items-center justify-between text-xs font-bold uppercase tracking-wider text-obsidian-900 hover:text-teal-600 transition" aria-expanded="false">
+                <span>View Lab Specs &amp; Access Schedule</span>
+                <svg class="program-chevron w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+              <div class="program-details hidden mt-3 pt-3 border-t border-dashed border-museum-300 text-xs text-slateink-600 space-y-2">
+                <p><strong class="text-obsidian-900">Available Tools:</strong> TouchDesigner, OpenFrameworks, WebGL shaders, LiDAR sensors, and spatial Ambisonic rigs.</p>
+                <p><strong class="text-obsidian-900">Eligibility:</strong> Open to NYC-based independent artists and collectives with zero studio rental fees under our 501(c)(3) charter.</p>
+                <a href="#contact" data-route="contact" class="nav-link inline-block text-teal-600 font-bold hover:underline pt-1">Request Lab Session &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Program Card 2: Youth & Community Tech -->
+          <article data-category="youth-tech" class="program-card bg-white rounded-3xl overflow-hidden border border-museum-200 shadow-xs hover:shadow-md transition-all flex flex-col justify-between group">
+            <div>
+              <div class="h-52 bg-gradient-to-br from-obsidian-950 via-obsidian-800 to-copper-600 relative overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80"
+                  alt="Students and teaching artists collaborating during a creative coding and digital storytelling workshop"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                />
+                <div class="hidden w-full h-full flex items-center justify-center text-copper-400">
+                  <svg class="w-12 h-12" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                    <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+                    <circle cx="9" cy="7" r="4" />
+                  </svg>
+                </div>
+                <span class="absolute top-3.5 left-3.5 bg-obsidian-950/85 backdrop-blur-sm text-copper-400 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                  Youth &amp; Community Tech
+                </span>
+              </div>
+              <div class="p-6 sm:p-7 space-y-2.5">
+                <h3 class="font-display font-bold text-2xl text-obsidian-900">NYC Youth Creative Coding &amp; Interactive Design</h3>
+                <p class="text-sm text-slateink-600 leading-relaxed">
+                  Tuition-free weekend intensives and school partnerships teaching Manhattan and NYC public-school teens generative art, interactive sound, and ethical digital literacy.
+                </p>
+              </div>
+            </div>
+
+            <div class="px-6 sm:px-7 pb-6 pt-3 border-t border-museum-200">
+              <button type="button" class="expand-program-btn w-full flex items-center justify-between text-xs font-bold uppercase tracking-wider text-obsidian-900 hover:text-teal-600 transition" aria-expanded="false">
+                <span>View Curriculum &amp; School Partnerships</span>
+                <svg class="program-chevron w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+              <div class="program-details hidden mt-3 pt-3 border-t border-dashed border-museum-300 text-xs text-slateink-600 space-y-2">
+                <p><strong class="text-obsidian-900">Loaner Hardware:</strong> Laptops, MIDI controllers, and microcontrollers provided free during workshops.</p>
+                <p><strong class="text-obsidian-900">Contact Desk:</strong> Educators can coordinate classroom modules at <a href="mailto:query@3ldart.store" class="text-teal-600 underline font-semibold">query@3ldart.store</a>.</p>
+                <a href="#contact" data-route="contact" class="nav-link inline-block text-teal-600 font-bold hover:underline pt-1">Enroll or Partner With Us &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Program Card 3: Public Exhibitions -->
+          <article data-category="exhibitions" class="program-card bg-white rounded-3xl overflow-hidden border border-museum-200 shadow-xs hover:shadow-md transition-all flex flex-col justify-between group">
+            <div>
+              <div class="h-52 bg-gradient-to-br from-obsidian-950 via-teal-600 to-obsidian-900 relative overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=1000&q=80"
+                  alt="Visitors experiencing a contemporary light sculpture and digital projection gallery exhibition"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                />
+                <div class="hidden w-full h-full flex items-center justify-center text-teal-400">
+                  <svg class="w-12 h-12" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                    <rect x="3" y="3" width="18" height="18" rx="2" />
+                    <circle cx="8.5" cy="8.5" r="1.5" />
+                    <polyline points="21 15 16 10 5 21" />
+                  </svg>
+                </div>
+                <span class="absolute top-3.5 left-3.5 bg-obsidian-950/85 backdrop-blur-sm text-teal-400 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                  Public Exhibitions
+                </span>
+              </div>
+              <div class="p-6 sm:p-7 space-y-2.5">
+                <h3 class="font-display font-bold text-2xl text-obsidian-900">Open-Access Light, Sound &amp; Civic Media Showcases</h3>
+                <p class="text-sm text-slateink-600 leading-relaxed">
+                  Free seasonal exhibitions, artist talks, and live audiovisual performances inviting New Yorkers to experience experimental art in welcoming neighborhood spaces.
+                </p>
+              </div>
+            </div>
+
+            <div class="px-6 sm:px-7 pb-6 pt-3 border-t border-museum-200">
+              <button type="button" class="expand-program-btn w-full flex items-center justify-between text-xs font-bold uppercase tracking-wider text-obsidian-900 hover:text-teal-600 transition" aria-expanded="false">
+                <span>View Exhibition Access &amp; Artist Calls</span>
+                <svg class="program-chevron w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+              <div class="program-details hidden mt-3 pt-3 border-t border-dashed border-museum-300 text-xs text-slateink-600 space-y-2">
+                <p><strong class="text-obsidian-900">Admission Policy:</strong> 100% free public admission with tactile/audio accessibility accommodations.</p>
+                <p><strong class="text-obsidian-900">Artist Honoraria:</strong> Exhibiting artists retain full copyright and receive nonprofit exhibition stipends.</p>
+                <a href="#contact" data-route="contact" class="nav-link inline-block text-teal-600 font-bold hover:underline pt-1">Submit Exhibition Proposal &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Program Card 4: Artist Residencies & Open-Source Toolkits -->
+          <article data-category="digital-labs" class="program-card bg-white rounded-3xl overflow-hidden border border-museum-200 shadow-xs hover:shadow-md transition-all flex flex-col justify-between group">
+            <div>
+              <div class="h-52 bg-gradient-to-br from-obsidian-950 via-obsidian-900 to-copper-500 relative overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1000&q=80"
+                  alt="Creative technologists and visual designers testing open-source interface prototypes in New York"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                />
+                <div class="hidden w-full h-full flex items-center justify-center text-copper-400">
+                  <svg class="w-12 h-12" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                    <polyline points="16 18 22 12 16 6" />
+                    <polyline points="8 6 2 12 8 18" />
+                  </svg>
+                </div>
+                <span class="absolute top-3.5 left-3.5 bg-obsidian-950/85 backdrop-blur-sm text-copper-400 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                  Residencies &amp; Open Source
+                </span>
+              </div>
+              <div class="p-6 sm:p-7 space-y-2.5">
+                <h3 class="font-display font-bold text-2xl text-obsidian-900">3LD Interdisciplinary Artist-Technologist Residencies</h3>
+                <p class="text-sm text-slateink-600 leading-relaxed">
+                  Eight-week research and production fellowships pairing visual artists with creative technologists to build open-source artistic software and documentation for public release.
+                </p>
+              </div>
+            </div>
+
+            <div class="px-6 sm:px-7 pb-6 pt-3 border-t border-museum-200">
+              <button type="button" class="expand-program-btn w-full flex items-center justify-between text-xs font-bold uppercase tracking-wider text-obsidian-900 hover:text-teal-600 transition" aria-expanded="false">
+                <span>View Fellowship Stipend &amp; Terms</span>
+                <svg class="program-chevron w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+              <div class="program-details hidden mt-3 pt-3 border-t border-dashed border-museum-300 text-xs text-slateink-600 space-y-2">
+                <p><strong class="text-obsidian-900">Administrative Office:</strong> 33 W END AVE APT 3F, NEW YORK NY 10023 (EIN: 93-4576423).</p>
+                <p><strong class="text-obsidian-900">Public Benefit:</strong> Fellows host one free community workshop and release open-source tutorials on <strong>3ldart.store</strong>.</p>
+                <a href="#contact" data-route="contact" class="nav-link inline-block text-teal-600 font-bold hover:underline pt-1">Inquire About Fellowship Cycle &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- Featured NYC Exhibition & Residency Spotlight -->
+      <div class="bg-obsidian-900 text-white border-y border-obsidian-800 py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-6">
+              <div class="rounded-3xl overflow-hidden border border-teal-500/30 shadow-2xl bg-obsidian-950 aspect-[16/10] relative">
+                <img
+                  src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1200&q=80"
+                  alt="Vibrant architectural color and interactive projection installation in Manhattan"
+                  class="w-full h-full object-cover"
+                  onerror="this.style.display='none';"
+                />
+                <div class="absolute top-4 left-4 bg-copper-500 text-obsidian-950 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                  Featured NYC Residency Spotlight
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 space-y-5">
+              <p class="text-xs font-bold uppercase tracking-[0.2em] text-teal-400">New York City Public Arts Initiative</p>
+              <h2 class="font-display font-bold text-3xl sm:text-5xl text-white leading-tight">
+                Luminous Architectures: Mapping Urban Memory Through Light &amp; Sound
+              </h2>
+              <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                Supported by <strong>3LD ART AND TECHNOLOGY INC</strong> (EIN: <strong>93-4576423</strong>), our current cohort of New York visual artists and sound designers transforms architectural spaces using responsive sensors, real-time generative visuals, and neighborhood oral histories.
+              </p>
+              <div class="flex flex-wrap gap-3 pt-2">
+                <a href="#contact" data-route="contact" class="nav-link bg-teal-500 hover:bg-teal-400 text-obsidian-950 font-bold px-6 py-3.5 rounded-xl transition">
+                  Collaborate With Us
+                </a>
+                <a href="#about" data-route="about" class="nav-link bg-white/10 hover:bg-white/15 text-white border border-white/20 font-semibold px-6 py-3.5 rounded-xl transition">
+                  Read Our Full Story
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- =========================================================
+         PAGE 2: ABOUT US
+         ========================================================= -->
+    <section id="page-about" class="page-view" aria-labelledby="about-heading">
+      <!-- Visual Gallery Banner -->
+      <div class="relative bg-obsidian-900 text-white border-b border-obsidian-800 overflow-hidden">
+        <img
+          src="https://images.unsplash.com/photo-1536924940846-227afb31e2a5?auto=format&fit=crop&w=1400&q=80"
+          alt="Contemporary gallery installation and creative studio space in New York City"
+          class="absolute inset-0 w-full h-full object-cover opacity-30"
+          onerror="this.style.display='none';"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-obsidian-950/95 via-obsidian-900/85 to-obsidian-900/70"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-teal-400 mb-2">Institutional Charter &amp; Mission</p>
+          <h1 id="about-heading" class="font-display font-bold text-4xl sm:text-6xl tracking-tight mb-4">
+            About 3LD ART AND TECHNOLOGY INC
+          </h1>
+          <p class="text-slate-200 text-base sm:text-lg max-w-3xl leading-relaxed">
+            A New York City 501(c)(3) nonprofit dedicated to expanding public access to contemporary digital art, spatial media, creative coding education, and interdisciplinary artist residencies.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+          <!-- Left 7 Columns: Mission, Studio Photography & Core Pillars -->
+          <div class="lg:col-span-7 space-y-6 text-slateink-700 leading-relaxed">
+            <h2 class="font-display font-bold text-3xl sm:text-4xl text-obsidian-900">
+              Bridging Artistic Imagination &amp; Emerging Technology in Manhattan
+            </h2>
+            <p>
+              In a city celebrated globally as a capital of visual art and technological innovation, emerging artists, independent creators, and public-school youth still face steep financial and technical barriers to advanced media hardware, spatial projection systems, and creative software mentorship.
+            </p>
+            <p>
+              <strong>3LD ART AND TECHNOLOGY INC</strong> (Federal EIN: <strong>93-4576423</strong>), headquartered at <strong>33 W END AVE APT 3F, NEW YORK NY 10023</strong>, was established to make cutting-edge artistic tools and collaborative studio mentorship freely accessible to New York's creative community.
+            </p>
+
+            <!-- Studio Photography Card -->
+            <figure class="rounded-3xl overflow-hidden border border-museum-200 bg-obsidian-900 shadow-xs my-2">
+              <div class="aspect-[16/9] relative overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1100&q=80"
+                  alt="Artists and creative technologists collaborating on interactive media projects in New York"
+                  class="w-full h-full object-cover"
+                  onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                />
+                <div class="hidden w-full h-full bg-gradient-to-br from-obsidian-900 to-teal-600 flex items-center justify-center p-6 text-center text-white">
+                  <p class="font-display font-bold text-2xl text-teal-400">Collaborative Creative Technology &amp; Digital Art in New York, NY</p>
+                </div>
+              </div>
+              <figcaption class="px-5 py-3 bg-white text-xs text-slateink-600 border-t border-museum-200 flex items-center justify-between gap-2">
+                <span>Interdisciplinary Artist &amp; Technologist Collaboration</span>
+                <span class="font-mono text-teal-600 font-semibold">Manhattan, NY 10023</span>
+              </figcaption>
+            </figure>
+
+            <!-- Three Core Pillars -->
+            <h3 class="font-display font-bold text-2xl sm:text-3xl text-obsidian-900 pt-2">
+              Three Core Pillars
+            </h3>
+            <div class="grid sm:grid-cols-3 gap-4 pt-1">
+              <div class="bg-white p-5 rounded-2xl border border-museum-200 shadow-xs">
+                <span class="inline-block text-xs font-bold text-teal-600 uppercase tracking-wider mb-1">Pillar 01</span>
+                <h4 class="font-display font-bold text-lg text-obsidian-900 mb-1.5">Open Access to Creative Tools</h4>
+                <p class="text-xs sm:text-sm text-slateink-600">Zero-cost access to projection hardware, spatial audio, sensors, and open-source creative coding software.</p>
+              </div>
+              <div class="bg-white p-5 rounded-2xl border border-museum-200 shadow-xs">
+                <span class="inline-block text-xs font-bold text-copper-600 uppercase tracking-wider mb-1">Pillar 02</span>
+                <h4 class="font-display font-bold text-lg text-obsidian-900 mb-1.5">Interdisciplinary Artist Residencies</h4>
+                <p class="text-xs sm:text-sm text-slateink-600">Funded fellowships uniting visual artists, composers, and creative engineers to prototype public works.</p>
+              </div>
+              <div class="bg-white p-5 rounded-2xl border border-museum-200 shadow-xs">
+                <span class="inline-block text-xs font-bold text-obsidian-800 uppercase tracking-wider mb-1">Pillar 03</span>
+                <h4 class="font-display font-bold text-lg text-obsidian-900 mb-1.5">Civic &amp; Youth Digital Literacy</h4>
+                <p class="text-xs sm:text-sm text-slateink-600">Free NYC workshops equipping students and neighborhood residents with creative technology skills.</p>
+              </div>
+            </div>
+
+            <!-- Governance & 501(c)(3) Transparency Overview -->
+            <div class="bg-teal-50 rounded-3xl p-6 sm:p-7 border border-teal-100 space-y-3 mt-4">
+              <span class="inline-block text-xs font-bold uppercase tracking-wider text-teal-600">Governance &amp; 501(c)(3) Accountability</span>
+              <h3 class="font-display font-bold text-2xl text-obsidian-900">Nonprofit Stewardship &amp; Public Transparency</h3>
+              <p class="text-sm text-slateink-700 leading-relaxed">
+                <strong>3LD ART AND TECHNOLOGY INC</strong> operates as a tax-exempt 501(c)(3) nonprofit corporation under the laws of the <strong>State of New York</strong> (Federal EIN: <strong>93-4576423</strong>). Governed by an independent volunteer Board of Directors, the organization maintains strict conflict-of-interest policies, artist-first intellectual property protections, and transparent financial reporting so donors and cultural grantmakers can support our mission with confidence.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right 5 Columns: Official Institutional Registry Card -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-museum-200 shadow-sm space-y-6">
+              <div class="border-b border-museum-200 pb-4">
+                <span class="text-xs font-bold uppercase tracking-wider text-teal-600">Public Registry Profile</span>
+                <h2 class="font-display font-bold text-2xl text-obsidian-900 mt-1">Official Nonprofit Credentials</h2>
+              </div>
+
+              <dl class="space-y-4 text-sm">
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-slateink-600">Legal Organization Name</dt>
+                  <dd class="font-bold text-obsidian-900 text-base mt-0.5">3LD ART AND TECHNOLOGY INC</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-slateink-600">Federal Tax ID (EIN)</dt>
+                  <dd class="font-mono font-bold text-obsidian-900 text-base mt-0.5">93-4576423</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-slateink-600">Tax-Exempt Classification</dt>
+                  <dd class="font-medium text-obsidian-900 mt-0.5">501(c)(3) Cultural &amp; Educational Nonprofit</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-slateink-600">Mailing &amp; Administrative Address</dt>
+                  <dd class="font-medium text-obsidian-900 mt-0.5">33 W END AVE APT 3F, NEW YORK NY 10023</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-slateink-600">Official Email</dt>
+                  <dd class="mt-0.5">
+                    <a href="mailto:query@3ldart.store" class="font-semibold text-teal-600 hover:underline break-all">
+                      query@3ldart.store
+                    </a>
+                  </dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-slateink-600">Official Domain</dt>
+                  <dd class="font-semibold text-obsidian-900 mt-0.5">3ldart.store</dd>
+                </div>
+              </dl>
+
+              <div class="pt-2">
+                <a href="#contact" data-route="contact" class="nav-link w-full inline-flex items-center justify-center bg-obsidian-900 hover:bg-obsidian-800 text-white border border-teal-500/40 font-semibold py-3.5 px-5 rounded-xl transition">
+                  Connect With 3LD Art &amp; Tech
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 3: CONTACT US
+         ========================================================= -->
+    <section id="page-contact" class="page-view" aria-labelledby="contact-heading">
+      <div class="relative bg-obsidian-900 text-white py-14 sm:py-20 border-b border-obsidian-800 overflow-hidden">
+        <img
+          src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=1400&q=80"
+          alt="Manhattan New York City architectural skyline representing 3LD ART AND TECHNOLOGY INC"
+          class="absolute inset-0 w-full h-full object-cover opacity-25"
+          onerror="this.style.display='none';"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-obsidian-950/95 via-obsidian-900/85 to-obsidian-900/70"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-teal-400 mb-2">Studio Desk &amp; Public Registry</p>
+          <h1 id="contact-heading" class="font-display font-bold text-4xl sm:text-6xl tracking-tight mb-4">
+            Contact Us
+          </h1>
+          <p class="text-slate-200 text-base sm:text-lg max-w-3xl leading-relaxed">
+            Reach out to <strong>3LD ART AND TECHNOLOGY INC</strong> for artist residencies, NYC youth and community workshops, exhibition partnerships, or 501(c)(3) grant verification.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12">
+
+          <!-- Left 5 Columns: Official Organization Directory Card + Manhattan Visual Card -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-museum-200 shadow-sm space-y-6">
+              <div>
+                <span class="inline-block text-xs font-bold uppercase tracking-wider text-teal-600 bg-teal-50 border border-teal-100 px-3 py-1 rounded-full mb-2">
+                  Official Directory
+                </span>
+                <h2 class="font-display font-bold text-2xl sm:text-3xl text-obsidian-900 leading-tight">
+                  3LD ART AND TECHNOLOGY INC
+                </h2>
+                <p class="text-sm text-slateink-600 mt-1.5">
+                  Official organizational credentials for artist correspondence, cultural grants, and 501(c)(3) verification.
+                </p>
+              </div>
+
+              <div class="space-y-5 pt-2">
+                <!-- Organization Name -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-obsidian-900 text-teal-400 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-slateink-600">Organization Name</p>
+                    <p class="font-bold text-obsidian-900 text-base">3LD ART AND TECHNOLOGY INC</p>
+                  </div>
+                </div>
+
+                <!-- Email + One-Click Copy Button -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-teal-100 text-teal-600 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                  </div>
+                  <div class="min-w-0 flex-1">
+                    <p class="text-xs font-bold uppercase tracking-wider text-slateink-600">Email</p>
+                    <a href="mailto:query@3ldart.store" class="font-semibold text-teal-600 hover:underline break-all block mt-0.5">
+                      query@3ldart.store
+                    </a>
+                    <button id="copy-email-btn" type="button" class="mt-2.5 inline-flex items-center gap-1.5 text-xs font-semibold text-obsidian-900 bg-museum-100 hover:bg-museum-200 px-3 py-1.5 rounded-lg transition">
+                      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                      </svg>
+                      <span id="copy-email-label">Copy Email Address</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Federal EIN -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-copper-100 text-copper-600 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-slateink-600">Federal EIN</p>
+                    <p class="font-mono font-bold text-obsidian-900 text-base">93-4576423</p>
+                  </div>
+                </div>
+
+                <!-- Mailing Address -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-teal-100 text-teal-600 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-slateink-600">Mailing Address</p>
+                    <p class="font-bold text-obsidian-900 text-base">33 W END AVE APT 3F, NEW YORK NY 10023</p>
+                  </div>
+                </div>
+
+                <!-- Official Domain -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-obsidian-900 text-copper-400 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-slateink-600">Official Domain</p>
+                    <p class="font-semibold text-obsidian-900 text-base">3ldart.store</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Studio & Manhattan Visual Card -->
+            <div class="rounded-3xl overflow-hidden border border-museum-200 bg-obsidian-900 shadow-xs">
+              <div class="h-44 relative overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1534430480872-3498386e7856?auto=format&fit=crop&w=900&q=80"
+                  alt="West Side Manhattan New York neighborhood near West End Avenue"
+                  class="w-full h-full object-cover"
+                  onerror="this.style.display='none';"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950/90 via-obsidian-950/30 to-transparent"></div>
+                <div class="absolute bottom-3 left-4 right-4 text-white">
+                  <p class="text-[11px] font-bold uppercase tracking-wider text-teal-400">West End Avenue &bull; Upper West Side</p>
+                  <p class="text-xs text-slate-200">33 W END AVE APT 3F, NEW YORK NY 10023</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right 7 Columns: Validated Inquiry Form -->
+          <div class="lg:col-span-7">
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-museum-200 shadow-sm">
+              <h2 class="font-display font-bold text-3xl text-obsidian-900 mb-2">Studio &amp; Program Inquiry Form</h2>
+              <p class="text-sm text-slateink-600 mb-6">
+                Send your inquiry to our New York City coordination team and we will respond within 1–2 business days.
+              </p>
+
+              <!-- Form Validation & Confirmation Alert -->
+              <div id="contact-feedback" class="hidden mb-6 p-4 rounded-2xl border text-sm" role="status" aria-live="polite"></div>
+
+              <form id="contact-form" class="space-y-5" novalidate>
+                <div class="grid sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="contact-name" class="block text-sm font-semibold text-obsidian-900 mb-1.5">Full Name *</label>
+                    <input type="text" id="contact-name" name="name" required placeholder="e.g., Alex Rivera" class="w-full px-4 py-3 rounded-xl border border-museum-300 bg-museum-50/70 text-obsidian-900 focus:outline-none focus:ring-2 focus:ring-obsidian-900 focus:bg-white transition" />
+                  </div>
+                  <div>
+                    <label for="contact-email" class="block text-sm font-semibold text-obsidian-900 mb-1.5">Email Address *</label>
+                    <input type="email" id="contact-email" name="email" required placeholder="artist@example.com" class="w-full px-4 py-3 rounded-xl border border-museum-300 bg-museum-50/70 text-obsidian-900 focus:outline-none focus:ring-2 focus:ring-obsidian-900 focus:bg-white transition" />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="contact-topic" class="block text-sm font-semibold text-obsidian-900 mb-1.5">Program or Partnership Track</label>
+                  <select id="contact-topic" name="topic" class="w-full px-4 py-3 rounded-xl border border-museum-300 bg-museum-50/70 text-obsidian-900 focus:outline-none focus:ring-2 focus:ring-obsidian-900 focus:bg-white transition">
+                    <option value="Artist-Technologist Residency Fellowship">Artist-Technologist Residency Fellowship</option>
+                    <option value="Spatial Media & Digital Art Lab Access">Spatial Media &amp; Digital Art Lab Access</option>
+                    <option value="NYC Youth & School Creative Coding Workshop">NYC Youth &amp; School Creative Coding Workshop</option>
+                    <option value="Public Exhibition & Curatorial Partnership">Public Exhibition &amp; Curatorial Partnership</option>
+                    <option value="501(c)(3) Grant & Donor Verification (EIN: 93-4576423)">501(c)(3) Grant &amp; Donor Verification (EIN: 93-4576423)</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="contact-message" class="block text-sm font-semibold text-obsidian-900 mb-1.5">Message *</label>
+                  <textarea id="contact-message" name="message" rows="5" required placeholder="Tell us about your artistic practice, NYC school/community group, or partnership inquiry..." class="w-full px-4 py-3 rounded-xl border border-museum-300 bg-museum-50/70 text-obsidian-900 focus:outline-none focus:ring-2 focus:ring-obsidian-900 focus:bg-white transition"></textarea>
+                </div>
+
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-1">
+                  <p class="text-xs text-slateink-600">
+                    Direct email: <a href="mailto:query@3ldart.store" class="text-teal-600 font-semibold hover:underline">query@3ldart.store</a>
+                  </p>
+                  <button type="submit" class="inline-flex items-center justify-center gap-2 bg-obsidian-900 hover:bg-obsidian-800 text-white border border-teal-500/40 font-semibold px-6 py-3.5 rounded-xl shadow-sm transition shrink-0">
+                    <span>Submit Inquiry</span>
+                    <svg class="w-4 h-4 text-teal-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                    </svg>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 4: PRIVACY POLICY
+         ========================================================= -->
+    <section id="page-privacy" class="page-view" aria-labelledby="privacy-heading">
+      <div class="bg-obsidian-900 text-white py-14 sm:py-16 border-b border-obsidian-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-teal-400 mb-2">Governance &amp; Data Stewardship</p>
+          <h1 id="privacy-heading" class="font-display font-bold text-4xl sm:text-5xl tracking-tight mb-3">
+            Privacy Policy
+          </h1>
+          <p class="text-slate-300 text-sm sm:text-base">
+            Effective Date: January 1, 2026 &bull; Official Domain: <strong>3ldart.store</strong>
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-museum-200 shadow-xs space-y-8 text-slateink-700 leading-relaxed">
+
+          <div class="p-4 sm:p-5 rounded-2xl bg-teal-50 border border-teal-100 text-sm text-obsidian-900">
+            <strong>3LD ART AND TECHNOLOGY INC</strong> (Federal EIN: <strong>93-4576423</strong>), located at <strong>33 W END AVE APT 3F, NEW YORK NY 10023</strong>, is committed to safeguarding the privacy of artists, workshop participants, educators, donors, and visitors to <strong>3ldart.store</strong>.
+          </div>
+
+          <section class="space-y-3">
+            <h2 class="font-display font-bold text-2xl text-obsidian-900">1. Information We Collect</h2>
+            <p>We collect only personal information voluntarily provided in connection with our non-commercial charitable programs:</p>
+            <ul class="list-disc pl-6 space-y-2 text-sm sm:text-base">
+              <li><strong>Residency, Lab &amp; Workshop Inquiries:</strong> Name, email address, artistic or educational background, and project descriptions submitted through our online form or sent to <a href="mailto:query@3ldart.store" class="text-teal-600 underline">query@3ldart.store</a>.</li>
+              <li><strong>Charitable Donor Records:</strong> Donor name, mailing address, email, and contribution details maintained strictly to issue IRS 501(c)(3) tax acknowledgments under EIN <strong>93-4576423</strong>. Payment card credentials are handled exclusively by PCI-DSS compliant processors and are never stored on our servers.</li>
+              <li><strong>Technical &amp; Analytics Data:</strong> Standard, aggregated browser type and viewport metrics used solely to ensure site accessibility and responsive performance across desktop and mobile devices.</li>
+            </ul>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display font-bold text-2xl text-obsidian-900">2. Non-Commercial Use &amp; Zero Data-Selling Pledge</h2>
+            <p>
+              <strong>3LD ART AND TECHNOLOGY INC</strong> operates strictly for charitable educational and cultural purposes. We do <strong>not</strong> sell, rent, trade, or lease mailing lists, artist portfolios, student registrations, or donor records to third-party marketers, advertisers, or commercial data brokers. Information is shared only with trusted operational service providers bound by confidentiality obligations or as required by law.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display font-bold text-2xl text-obsidian-900">3. Security Safeguards &amp; Data Retention</h2>
+            <p>
+              We protect data transmitted through <strong>3ldart.store</strong> using HTTPS/TLS encryption and restricted administrative access controls, retaining records only as long as necessary to administer educational workshops, artist residencies, or State of New York and federal nonprofit compliance.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display font-bold text-2xl text-obsidian-900">4. Governing Law &amp; Privacy Contact</h2>
+            <p>
+              This Privacy Policy is governed by the laws of the <strong>State of New York</strong>. You may request access to, correction of, or deletion of your personal records by contacting us:
+            </p>
+            <div class="bg-museum-50 p-4 rounded-2xl border border-museum-200 text-sm text-obsidian-900 space-y-1">
+              <p><strong>Organization:</strong> 3LD ART AND TECHNOLOGY INC</p>
+              <p><strong>Federal EIN:</strong> 93-4576423</p>
+              <p><strong>Email:</strong> <a href="mailto:query@3ldart.store" class="text-teal-600 font-semibold hover:underline">query@3ldart.store</a></p>
+              <p><strong>Mailing Address:</strong> 33 W END AVE APT 3F, NEW YORK NY 10023</p>
+              <p><strong>Official Domain:</strong> 3ldart.store</p>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 5: TERMS OF USE
+         ========================================================= -->
+    <section id="page-terms" class="page-view" aria-labelledby="terms-heading">
+      <div class="bg-obsidian-900 text-white py-14 sm:py-16 border-b border-obsidian-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-teal-400 mb-2">Legal &amp; Artist Protections</p>
+          <h1 id="terms-heading" class="font-display font-bold text-4xl sm:text-5xl tracking-tight mb-3">
+            Terms of Use
+          </h1>
+          <p class="text-slate-300 text-sm sm:text-base">
+            Effective Date: January 1, 2026 &bull; Official Domain: <strong>3ldart.store</strong>
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-museum-200 shadow-xs space-y-8 text-slateink-700 leading-relaxed">
+
+          <section class="space-y-3">
+            <h2 class="font-display font-bold text-2xl text-obsidian-900">1. Acceptance of Terms</h2>
+            <p>
+              Welcome to <strong>3ldart.store</strong>, the official website of <strong>3LD ART AND TECHNOLOGY INC</strong> (Federal EIN: <strong>93-4576423</strong>). By accessing or using this website, you agree to comply with and be bound by these Terms of Use and our Privacy Policy.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display font-bold text-2xl text-obsidian-900">2. Charitable &amp; Educational Disclosure</h2>
+            <p>
+              <strong>3LD ART AND TECHNOLOGY INC</strong> is a tax-exempt 501(c)(3) nonprofit organization operating exclusively for charitable, artistic, and educational purposes in New York. All workshops, lab sessions, residencies, and exhibitions listed on <strong>3ldart.store</strong> are subject to studio capacity, scheduling, and charitable grant availability.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display font-bold text-2xl text-obsidian-900">3. Intellectual Property &amp; Artist Rights</h2>
+            <p>
+              All organizational branding, custom spatial-cube emblems, curatorial essays, and educational guides on <strong>3ldart.store</strong> are the property of <strong>3LD ART AND TECHNOLOGY INC</strong>, while resident and exhibiting artists retain full copyright in their original artworks unless explicitly licensed under an open-source agreement. Non-commercial educational citation is permitted with clear attribution.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display font-bold text-2xl text-obsidian-900">4. Acceptable Use &amp; Conduct</h2>
+            <p>Visitors agree to use <strong>3ldart.store</strong> lawfully and respectfully, and agree not to submit fraudulent inquiries, interfere with site infrastructure, or harvest contact information for commercial solicitation.</p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display font-bold text-2xl text-obsidian-900">5. Governing Law &amp; Contact Information</h2>
+            <p>
+              These Terms of Use shall be governed by and construed in accordance with the laws of the <strong>State of New York</strong>, without regard to conflict of law principles. Questions regarding these Terms may be sent to:
+            </p>
+            <div class="bg-museum-50 p-4 rounded-2xl border border-museum-200 text-sm text-obsidian-900 space-y-1">
+              <p><strong>3LD ART AND TECHNOLOGY INC</strong> (Federal EIN: 93-4576423)</p>
+              <p><strong>Email:</strong> <a href="mailto:query@3ldart.store" class="text-teal-600 font-semibold hover:underline">query@3ldart.store</a></p>
+              <p><strong>Mailing Address:</strong> 33 W END AVE APT 3F, NEW YORK NY 10023</p>
+              <p><strong>Official Domain:</strong> 3ldart.store</p>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site-Wide Footer Across All Views -->
+  <footer class="bg-obsidian-950 text-museum-200 border-t border-obsidian-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="grid md:grid-cols-12 gap-10 pb-10 border-b border-obsidian-800">
+
+        <!-- Organization Identity -->
+        <div class="md:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-obsidian-900 border border-teal-500/40 flex items-center justify-center text-teal-400 shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 21 7 21 17 12 22 3 17 3 7 12 2" />
+                <polyline points="3 7 12 12 21 7" />
+                <line x1="12" y1="22" x2="12" y2="12" />
+              </svg>
+            </div>
+            <div>
+              <p class="font-display font-bold text-white text-lg tracking-tight leading-none">3LD ART AND TECHNOLOGY INC</p>
+              <p class="text-xs text-teal-400 mt-1">3ldart.store</p>
+            </div>
+          </div>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            A New York City 501(c)(3) nonprofit bridging contemporary visual art, spatial media, and accessible creative technology education across Manhattan and the five boroughs.
+          </p>
+          <div class="text-xs text-museum-100 space-y-1 pt-1">
+            <p><span class="text-slate-400">Federal EIN:</span> <strong class="text-teal-400 font-mono">93-4576423</strong></p>
+            <p><span class="text-slate-400">Address:</span> 33 W END AVE APT 3F, NEW YORK NY 10023</p>
+            <p>
+              <span class="text-slate-400">Email:</span>
+              <a href="mailto:query@3ldart.store" class="text-copper-400 hover:text-white underline">
+                query@3ldart.store
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <!-- Navigation Links -->
+        <div class="md:col-span-3 space-y-3">
+          <h3 class="text-xs font-bold uppercase tracking-widest text-white">Navigation</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#home" data-route="home" class="nav-link hover:text-teal-400 transition">Home</a></li>
+            <li><a href="#about" data-route="about" class="nav-link hover:text-teal-400 transition">About Us</a></li>
+            <li><a href="#contact" data-route="contact" class="nav-link hover:text-teal-400 transition">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Governance & Legal -->
+        <div class="md:col-span-4 space-y-3">
+          <h3 class="text-xs font-bold uppercase tracking-widest text-white">Governance &amp; Legal</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#privacy" data-route="privacy" class="nav-link hover:text-teal-400 transition">Privacy Policy</a></li>
+            <li><a href="#terms" data-route="terms" class="nav-link hover:text-teal-400 transition">Terms of Use</a></li>
+          </ul>
+          <p class="text-xs text-slate-400 pt-2 leading-relaxed">
+            3LD ART AND TECHNOLOGY INC (EIN: 93-4576423) is a 501(c)(3) nonprofit organization governed by the laws of the State of New York.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>&copy; <span id="current-year">2026</span> 3LD ART AND TECHNOLOGY INC. All rights reserved.</p>
+        <p>Official Website: <span class="text-museum-100 font-medium">3ldart.store</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Client-Side Routing & Interactive Logic -->
+  <script>
+    (function () {
+      const VALID_ROUTES = ['home', 'about', 'contact', 'privacy', 'terms'];
+      const pageViews = document.querySelectorAll('.page-view');
+      const navLinks = document.querySelectorAll('.nav-link');
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // Hash-based multi-page routing
+      function navigateTo(route, updateHash = true) {
+        const targetRoute = VALID_ROUTES.includes(route) ? route : 'home';
+
+        pageViews.forEach((section) => {
+          section.classList.toggle('active', section.id === `page-${targetRoute}`);
+        });
+
+        navLinks.forEach((link) => {
+          const linkRoute = link.getAttribute('data-route');
+          const isHeaderDesktopLink = link.closest('header nav');
+          const isMobileLink = link.classList.contains('mobile-nav-item');
+
+          if (isHeaderDesktopLink) {
+            if (linkRoute === targetRoute) {
+              link.classList.add('bg-obsidian-900', 'text-white');
+              link.classList.remove('text-slateink-700', 'hover:text-obsidian-900', 'hover:bg-museum-200/70');
+            } else {
+              link.classList.remove('bg-obsidian-900', 'text-white');
+              link.classList.add('text-slateink-700', 'hover:text-obsidian-900', 'hover:bg-museum-200/70');
+            }
+          }
+
+          if (isMobileLink) {
+            if (linkRoute === targetRoute) {
+              link.classList.add('bg-obsidian-900', 'text-white');
+              link.classList.remove('text-slateink-700', 'hover:bg-museum-200/70');
+            } else {
+              link.classList.remove('bg-obsidian-900', 'text-white');
+              link.classList.add('text-slateink-700', 'hover:bg-museum-200/70');
+            }
+          }
+        });
+
+        if (updateHash) {
+          history.replaceState(null, '', `#${targetRoute}`);
+        }
+
+        if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+          mobileMenu.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
+        }
+
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      navLinks.forEach((link) => {
+        link.addEventListener('click', (e) => {
+          const route = link.getAttribute('data-route');
+          if (route) {
+            e.preventDefault();
+            navigateTo(route, true);
+          }
+        });
+      });
+
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isHidden = mobileMenu.classList.toggle('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+          iconOpen.classList.toggle('hidden', !isHidden);
+          iconClose.classList.toggle('hidden', isHidden);
+        });
+      }
+
+      window.addEventListener('hashchange', () => {
+        const hashRoute = window.location.hash.replace('#', '').toLowerCase();
+        navigateTo(hashRoute || 'home', false);
+      });
+
+      const initialRoute = window.location.hash.replace('#', '').toLowerCase() || 'home';
+      navigateTo(initialRoute, false);
+
+      // Interactive Creative Labs & Public Programs Filter & Accordion Logic
+      const filterPills = document.querySelectorAll('.program-filter-pill');
+      const programCards = document.querySelectorAll('.program-card');
+
+      filterPills.forEach((pill) => {
+        pill.addEventListener('click', () => {
+          const selectedFilter = pill.getAttribute('data-filter');
+
+          filterPills.forEach((btn) => {
+            const isSelected = btn === pill;
+            btn.classList.toggle('bg-obsidian-900', isSelected);
+            btn.classList.toggle('text-white', isSelected);
+            btn.classList.toggle('border-obsidian-900', isSelected);
+            btn.classList.toggle('bg-white', !isSelected);
+            btn.classList.toggle('text-obsidian-900', !isSelected);
+            btn.classList.toggle('border-museum-300', !isSelected);
+          });
+
+          programCards.forEach((card) => {
+            const cardCat = card.getAttribute('data-category');
+            const matches = selectedFilter === 'all' || cardCat === selectedFilter;
+            card.classList.toggle('hidden', !matches);
+          });
+        });
+      });
+
+      document.querySelectorAll('.expand-program-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const detailsPanel = btn.nextElementSibling;
+          const chevron = btn.querySelector('.program-chevron');
+          if (!detailsPanel) return;
+
+          const isNowHidden = detailsPanel.classList.toggle('hidden');
+          btn.setAttribute('aria-expanded', String(!isNowHidden));
+          if (chevron) {
+            chevron.classList.toggle('rotate-180', !isNowHidden);
+          }
+        });
+      });
+
+      // One-Click Copy Email on Contact Page
+      const copyEmailBtn = document.getElementById('copy-email-btn');
+      const copyEmailLabel = document.getElementById('copy-email-label');
+      if (copyEmailBtn && copyEmailLabel) {
+        copyEmailBtn.addEventListener('click', () => {
+          const emailText = 'query@3ldart.store';
+          const tempArea = document.createElement('textarea');
+          tempArea.value = emailText;
+          tempArea.style.position = 'fixed';
+          tempArea.style.opacity = '0';
+          document.body.appendChild(tempArea);
+          tempArea.select();
+          try {
+            document.execCommand('copy');
+            copyEmailLabel.textContent = 'Copied to Clipboard!';
+            setTimeout(() => {
+              copyEmailLabel.textContent = 'Copy Email Address';
+            }, 2500);
+          } catch (err) {
+            copyEmailLabel.textContent = emailText;
+          }
+          document.body.removeChild(tempArea);
+        });
+      }
+
+      // Validated Contact & Inquiry Form
+      const contactForm = document.getElementById('contact-form');
+      const contactFeedback = document.getElementById('contact-feedback');
+      if (contactForm && contactFeedback) {
+        contactForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+
+          const name = document.getElementById('contact-name').value.trim();
+          const email = document.getElementById('contact-email').value.trim();
+          const topic = document.getElementById('contact-topic').value;
+          const message = document.getElementById('contact-message').value.trim();
+
+          if (!name || !email || !message) {
+            contactFeedback.className = 'mb-6 p-4 rounded-2xl border border-red-400 bg-red-50 text-red-800 text-sm font-medium';
+            contactFeedback.textContent = 'Please complete your full name, email address, and message before submitting.';
+            contactFeedback.classList.remove('hidden');
+            return;
+          }
+
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!emailRegex.test(email)) {
+            contactFeedback.className = 'mb-6 p-4 rounded-2xl border border-red-400 bg-red-50 text-red-800 text-sm font-medium';
+            contactFeedback.textContent = 'Please enter a valid email address.';
+            contactFeedback.classList.remove('hidden');
+            return;
+          }
+
+          const safeName = name.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+          const safeTopic = topic.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+          contactFeedback.className = 'mb-6 p-4 rounded-2xl border border-teal-500 bg-teal-50 text-obsidian-900 text-sm';
+          contactFeedback.innerHTML = `
+            <p class="font-bold mb-1">Thank you, ${safeName} — Inquiry Received</p>
+            <p><strong>3LD ART AND TECHNOLOGY INC</strong> has logged your message regarding <strong>${safeTopic}</strong>. For direct follow-up, you may also write to <a href="mailto:query@3ldart.store" class="text-teal-600 underline font-semibold">query@3ldart.store</a>.</p>
+          `;
+          contactFeedback.classList.remove('hidden');
+          contactForm.reset();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
